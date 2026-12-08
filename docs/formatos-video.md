@@ -1,28 +1,29 @@
 # Formatos de vídeo curto (Reels, TikTok, Shorts)
 
-Baseado no que funcionou no Criações 3D: vídeo curto, um desafio ou pergunta, resposta só no fim, uma única ação pedida.
+Linha do canal: vídeos reflexivos, mensagens, passagens e histórias da Bíblia. Tom calmo e acolhedor, voz serena, trilha suave. Não seguimos o formato de desafio do Criações 3D.
 
-## Formatos para testar
-1. **Pause quando...** (~12 s): "Pause quando a arca fechar a porta." A pessoa comenta o resultado. É o formato que mais gerou comentário no outro canal.
-2. **Complete o versículo / Quem disse isso?** (~15 s): pergunta no quadro 0, resposta no fim.
-3. **A história de ___ em 30 segundos**: em série por partes ("Parte 2 amanhã").
-4. **Você sabia?** (20-30 s): um fato da passagem, com a referência na tela.
-5. **Versículo do dia**: cena animada com voz calma.
+## Formatos
+1. **Reflexão (20-40 s):** um versículo, uma ideia, uma aplicação para o dia de hoje.
+2. **Mensagem (15-30 s):** palavra de ânimo para quem está cansado, com ansiedade, com medo, etc., sempre ancorada num texto.
+3. **Passagem em foco (30-45 s):** o que o trecho diz, com livro, capítulo e versículo na tela.
+4. **História em partes (30-60 s cada):** Davi, José, Rute, Ester, em série ("Parte 2 amanhã").
+5. **Oração (15-30 s):** oração curta baseada num salmo.
+
+## Estrutura de um vídeo
+- 0-3 s: frase de abertura que prende (pergunta ou afirmação).
+- Meio: o texto bíblico e a reflexão, uma ideia só.
+- Fim: uma ação só ("Salve para ler depois" ou "Marque alguém que precisa ouvir").
+- Referência bíblica sempre visível.
 
 ## Regras
-- Pergunta na tela no quadro 0. Algo que muda a cada 2-4 s. Final que emenda no começo.
-- Pedir uma ação só: "Comenta!" ou "Segue, que amanhã tem outro!".
-- Mudar uma coisa grande por vez e comparar pelos números (24 h depois).
-- Primeiro 1 vídeo piloto. Só depois produzir em série.
-
-## Fidelidade ao texto
-- Contar o que a passagem diz e citar livro, capítulo e versículo (ex.: Gênesis 6-9).
-- Não inventar fala nem detalhe. Tradição ou cena imaginada deve ser dita como tal.
+- Contar o que a passagem diz. Não inventar fala nem detalhe. Tradição ou cena imaginada deve ser dita como tal.
+- Tom reverente, sem polêmica entre igrejas.
 - Deus como luz e voz, sem rosto (a confirmar com o Lucas).
-- Tom reverente, sem piada com o sagrado, sem polêmica entre igrejas.
+- Mudar uma coisa grande por vez e comparar pelos números 24 h depois.
+- Primeiro 1 vídeo piloto, depois a série.
 
 ## Tradução e direitos
 ARA, ARC, NVI e NTLH têm direitos de editora. Usar o texto contado com nossas palavras, citações curtas com a referência, ou traduções livres (Almeida 1911/1914, Bíblia Livre). Conferir a licença antes de usar trecho longo.
 
 ## Legenda
-Referência bíblica, uma pergunta ("Você conhecia essa história?") e no máximo 5 hashtags: #biblia #historiasdabiblia #fe #deus #jesus
+Referência bíblica, uma pergunta de reflexão e no máximo 5 hashtags: #biblia #historiasdabiblia #fe #deus #jesus

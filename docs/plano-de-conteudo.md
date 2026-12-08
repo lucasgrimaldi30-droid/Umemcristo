@@ -2,9 +2,9 @@
 
 ## Pilares
 1. **Versículo do dia:** imagem simples com o texto e a referência.
-2. **Entenda o texto:** carrossel explicando um trecho em 5 a 7 slides.
+2. **Reflexão e mensagem:** vídeo curto com uma ideia e uma aplicação para o dia.
 3. **Oração:** reel curto ou imagem com uma oração baseada num salmo.
-4. **Personagens da Bíblia:** quem foi, o que viveu, o que ensina hoje.
+4. **Histórias da Bíblia:** personagens e passagens contadas em partes.
 5. **Plano de leitura:** convite para ler um livro em poucos dias.
 
 ## Calendário semanal (sugestão)
