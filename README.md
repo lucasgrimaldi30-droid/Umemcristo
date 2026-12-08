@@ -5,6 +5,8 @@ Canal bíblico no Instagram: versículos, reflexões curtas e convites à Palavr
 ## Estrutura
 
 - `docs/identidade.md`: propósito, público, tom de voz e visual.
+- `docs/formatos-video.md`: formatos de vídeo curto e regras (receita do Criações 3D).
+- `calendario.md`: o que foi feito e postado.
 - `docs/plano-de-conteudo.md`: pilares, formatos e calendário semanal.
 - `conteudo/modelos/`: modelos de legenda e roteiro de reels.
 - `conteudo/versiculos/`: banco de versículos por tema.

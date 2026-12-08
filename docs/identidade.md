@@ -18,6 +18,7 @@
 - Mesmo layout em todos os posts, para o perfil ficar reconhecível.
 
 ## A definir pelo Lucas
-- Versão da Bíblia usada (ARA, NVI, NAA...).
+- Linha do canal (católica, evangélica ou geral) e como mostrar Deus e Jesus.
+- Tradução: ARA, ARC, NVI e NTLH têm direitos de editora. Preferir Almeida 1911/1914 ou Bíblia Livre, ou contar com nossas palavras.
 - Cores e logo.
 - Se o canal terá rosto/voz de uma pessoa ou será só texto.
